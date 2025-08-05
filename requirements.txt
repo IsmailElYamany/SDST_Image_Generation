@@ -1,0 +1,13 @@
+torch==2.4.1
+torchvision==0.19.1
+numpy==1.26.0
+xformers==0.0.28.post1
+transformers==4.46.3
+diffusers
+opencv-python-headless
+accelerate
+matplotlib
+packaging
+Pillow
+scipy
+git+https://github.com/openai/CLIP.git
