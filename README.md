@@ -28,7 +28,7 @@ pip install -r requirements.txt
 
 
 # Inference
-We provide inference code for both subject-driven generation tasks and subject-driven image editing.
+Exemplary results can be found in the `outputs` folder.
 
 ## Download pre-trained checkpoints
 Download the checkpoint(`checkpoint-200000.zip`) from [Google Drive](https://drive.google.com/file/d/1uucz9IQFT2NbwLvazdnOX2vAROn-0nxU/view?usp=sharing), unzip it to your local folder.
